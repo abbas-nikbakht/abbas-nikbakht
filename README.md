@@ -24,8 +24,13 @@ A summary of completed projects can be found at the link below; please open the 
 • In the [Gridworld_3x4_gymnasium](https://github.com/abbas-nikbakht/Reinforcement-Learning/tree/main/Environments/Gridworld_3x4_gymnasium), This project provides an interactive 3×4 "GridWorld" environment designed to help understand the fundamental concepts of reinforcement learning environments, utilizing the Gymnasium library.
 
 
-<!--
-<p align="center">
-  <img src="assets/projects-portfolio.gif" width="800">
-</p>
--->
+### Dynamic Programming
+• In the [Policy Evaluation](https://github.com/abbas-nikbakht/Reinforcement-Learning/tree/main/Dynamic_Programming/1-%20Policy%20Evaluation), demonstrates how the Iterative Policy Evaluation algorithm can be used to estimate the state-value function of a fixed policy in a stochastic 3×4 GridWorld environment.
+
+• In the [Policy Evaluation](https://github.com/abbas-nikbakht/Reinforcement-Learning/tree/main/Dynamic_Programming/2-%20Policy%20Iteration), demonstrates how the Policy Iteration algorithm can be used to find an optimal policy in a stochastic 3×4 GridWorld environment.
+
+
+
+
+
+
