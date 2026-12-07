@@ -27,7 +27,7 @@ A summary of completed projects can be found at the link below; please open the 
 ### Dynamic Programming
 • In the [Policy Evaluation](https://github.com/abbas-nikbakht/Reinforcement-Learning/tree/main/Dynamic_Programming/1-%20Policy%20Evaluation), demonstrates how the Iterative Policy Evaluation algorithm can be used to estimate the state-value function of a fixed policy in a stochastic 3×4 GridWorld environment.
 
-• In the [Policy Evaluation](https://github.com/abbas-nikbakht/Reinforcement-Learning/tree/main/Dynamic_Programming/2-%20Policy%20Iteration), demonstrates how the Policy Iteration algorithm can be used to find an optimal policy in a stochastic 3×4 GridWorld environment.
+• In the [Policy Iteration](https://github.com/abbas-nikbakht/Reinforcement-Learning/tree/main/Dynamic_Programming/2-%20Policy%20Iteration), demonstrates how the Policy Iteration algorithm can be used to find an optimal policy in a stochastic 3×4 GridWorld environment.
 
 
 
